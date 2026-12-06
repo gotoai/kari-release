@@ -8,8 +8,7 @@ toc_max_heading_level: 2
 
 # 更新履歴
 
-Kari の各リリースで変わった点を、新しい順にまとめています。最新版は [GitHub のリリースページ](https://github.com/gotoai/kari-release/releases)からダウンロードできます。
-
+Kari の各リリースで変わった点を、新しい順にまとめています。
 Kari は [goose](https://github.com/aaif-goose/goose) v1.47.0 をもとに開発しています。
 
 ## v0.7.5 {#v0.7.5}

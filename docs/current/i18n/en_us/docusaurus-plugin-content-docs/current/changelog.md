@@ -8,8 +8,7 @@ toc_max_heading_level: 2
 
 # Changelog
 
-What changed in each Kari release, newest first. The latest version can be downloaded from the [GitHub releases page](https://github.com/gotoai/kari-release/releases).
-
+What changed in each Kari release, newest first.
 Kari is built on [goose](https://github.com/aaif-goose/goose) v1.47.0.
 
 ## v0.7.5 {#v0.7.5}
