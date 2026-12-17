@@ -11,6 +11,34 @@ toc_max_heading_level: 2
 What changed in each Kari release, newest first.
 Kari is built on [goose](https://github.com/aaif-goose/goose) v1.47.0.
 
+## v0.7.6 {#v0.7.6}
+
+December 17, 2026
+
+Kari can now upgrade itself. This starts with v0.7.6, so if you are on v0.7.5 or earlier, download and install v0.7.6 as before.
+
+### New
+
+- **Kari upgrades itself** (macOS, Windows, and the Linux `.deb`): when a new version is out, a red "New x.y.z" appears beside "Kari" in the tab bar. Its menu downloads the new version and, once it is ready, installs it. Installing restarts Kari, with your chats, settings and sign-ins kept.
+- Kari installs a new version only when you choose to.
+- On Linux, installing asks for the administrator password.
+- **Settings ▸ App ▸ Kari Upgrade** has a new **Automatic Download** switch (on by default). When it is on, a new version is downloaded in the background; installing it is still up to you.
+
+### Changed
+
+- A new version is announced in the tab bar instead of a dialog at launch.
+- The Claude subscription runs a newer Claude Code, and the ChatGPT subscription a newer Codex.
+- Updating a subscription's adapter shows its progress in the dialog. The download continues if you close the dialog, and its progress shows beside "Kari" in the tab bar and on the provider's card in Settings. A notification says when the update is done or has failed.
+- **Newer models run with their proper context and output limits.** The information on each model's context window and output limit has been updated.
+
+### Removed
+
+- **Model costs are no longer shown.** The session cost under the chat input is replaced by token counts (sent ↑, received ↓). A message's usage no longer shows a cost, and the **Cost Tracking** switch in Settings ▸ App is gone. Token counts, speed and context use are shown as before. For questions about model costs, please contact the provider of the model you use.
+
+### Fixed
+
+- Kari's bundled Python wrote files (`__pycache__`) into the installed app.
+
 ## v0.7.5 {#v0.7.5}
 
 November 28, 2026
