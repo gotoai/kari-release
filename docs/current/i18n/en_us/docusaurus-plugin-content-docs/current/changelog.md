@@ -11,6 +11,27 @@ toc_max_heading_level: 2
 What changed in each Kari release, newest first.
 Kari is built on [goose](https://github.com/aaif-goose/goose) v1.47.0.
 
+## v0.7.7 {#v0.7.7}
+
+December 25, 2026
+
+Opus 5.6 and Sonnet 5.6 with the Claude subscription, and models shown by name and version. Models can also be chosen again after a subscription's agent is updated.
+
+### Changed
+
+- **With the Claude subscription, `opus` now runs Opus 5.6 and `sonnet` runs Sonnet 5.6** (both were 5.5). Chats set to one of them, and your default model if it is one of them, move to the new version once the Claude agent is updated. To stay on 5.5, choose "Opus 5.5" or "Sonnet 5.5" in the model list.
+- **The Claude subscription's models are shown by name and version**, such as "Opus 5.6", in the model picker, under the chat input and among your recent models. The picker also shows the model's ID in small text under the name.
+- With the Claude subscription, you can now choose earlier versions from the list too, such as Opus 5.5 and Sonnet 5.5.
+  - To get a list that includes earlier versions, Kari starts Claude Code once, separately from your chats, each time it refreshes the list. Claude Code then makes its own start-up connections to Anthropic, including telemetry. These connections stay off for chats, as before.
+  - Kari refreshes the list when you open a Claude chat and the last refresh was more than a day ago, when you switch a chat's provider to the Claude subscription, after the agent is updated, and when you open the provider's card in Settings.
+- The Claude subscription runs a newer Claude Code, and the ChatGPT subscription a newer Codex.
+- The information on each model's context window and output limit has been updated, and now covers Claude Opus 5.6 and Sonnet 5.6.
+
+### Fixed
+
+- **Updating a subscription's agent emptied its model list**, which could stay empty until you opened the provider in Settings again. The list now stays during an update and is refreshed when the update finishes. The upgrade to v0.7.7 itself is the one exception: the list is empty until the agent update finishes.
+- **A chat opened before an agent update could not change its model afterwards.** If the agent update is not done yet, Kari now says so.
+
 ## v0.7.6 {#v0.7.6}
 
 December 17, 2026
