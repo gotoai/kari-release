@@ -13,7 +13,7 @@ Kari is built on [goose](https://github.com/aaif-goose/goose) v1.47.0.
 
 ## v0.7.7 {#v0.7.7}
 
-Release date to be announced
+December 25, 2026
 
 Opus 5.6 and Sonnet 5.6 with the Claude subscription, and models shown by name and version. Models can also be chosen again after a subscription's agent is updated.
 
